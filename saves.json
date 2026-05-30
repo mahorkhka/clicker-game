@@ -1,0 +1,42 @@
+{
+    "rrrrrr": {
+        "password": "7862",
+        "progress": {
+            "level": 1,
+            "corpses": 0,
+            "click_power": 1
+        }
+    },
+    "rrr": {
+        "password": "7862",
+        "progress": {
+            "level": 1,
+            "corpses": 0,
+            "click_power": 1
+        }
+    },
+    "rrrrr": {
+        "password": "88888",
+        "progress": {
+            "level": 1,
+            "corpses": 0,
+            "click_power": 1
+        }
+    },
+    "rr": {
+        "password": "rrrr",
+        "progress": {
+            "level": 1,
+            "corpses": 0,
+            "click_power": 1
+        }
+    },
+    "tttt": {
+        "password": "7777",
+        "progress": {
+            "level": 2,
+            "corpses": 1,
+            "click_power": 1
+        }
+    }
+}
